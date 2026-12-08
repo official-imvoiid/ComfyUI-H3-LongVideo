@@ -1,0 +1,14 @@
+[project]
+name = "h3-long-video"
+description = "Long videos with MiniMax H3: rendered in short parts, saved one by one and joined. Optional image, video and audio references, first and last frame."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/YOUR_GITHUB_NAME/ComfyUI-H3-LongVideo"
+
+[tool.comfy]
+PublisherId = "YOUR_PUBLISHER_ID"
+DisplayName = "MiniMax H3 Long Video"
+Icon = ""
