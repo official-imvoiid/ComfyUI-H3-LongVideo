@@ -41,4 +41,4 @@ Running with changed settings and the same `job_name` overwrites the parts. If y
 - `save_folder` can point anywhere the ComfyUI process can write. Do not expose your ComfyUI to untrusted users.
 
 ## License
-GPL-3.0
+GPL-3.0 (Same License as Comfy-Org) 
