@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-h3-longvideo"  
 description = "Generate up to 1-min videos in ComfyUI! Supports Ref2Video (9 images, 3 videos, 3 audio) & FL2Video models with GGUF & Diffusion workflows."
-version = "1.0.0"             
+version = "1.0.1"             
 license = { file = "LICENSE" }
 dependencies = []
 
